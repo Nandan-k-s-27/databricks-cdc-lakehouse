@@ -1,0 +1,27 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databricks Asset Bundles
+.databricks/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
