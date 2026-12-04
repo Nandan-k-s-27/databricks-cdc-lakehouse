@@ -1,5 +1,7 @@
 # Azure Databricks CDC Lakehouse (Serverless + Unity Catalog)
 
+![Architecture: CDC Sources to Databricks to ADLS Gen2](docs/architecture.jpg)
+
 A production-grade, multi-source **Change Data Capture (CDC) Bronze Data Lakehouse** running on **Azure Databricks Serverless compute**, governed by **Unity Catalog**, and persisted to **Azure Data Lake Storage (ADLS) Gen2** as Delta Lake tables.
 
 ---
